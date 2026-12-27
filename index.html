@@ -3,104 +3,236 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ceylon Roast | Home</title>
+  <title>Malindu Indumina | Software Engineering Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav-inner">
-      <a class="brand" href="index.html">
-        <span class="brand-mark" aria-hidden="true">CR</span>
-        <span>Ceylon Roast</span>
-      </a>
-      <nav aria-label="Primary Navigation">
-        <ul class="nav-list">
-          <li><a class="active" href="index.html">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
+  <div class="scroll-meter" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="wordmark" href="#top">Malindu Indumina.</a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#contact">Contact</a>
       </nav>
     </div>
   </header>
 
-  <main>
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <span class="eyebrow">Matara &bull; Small-Batch Roastery</span>
-          <h1>Single-origin Sri Lankan coffee, brewed slow.</h1>
-          <p>
-            Hand-roasted highland beans paired with warm morning bakes. Designed as a
-            multi-page static showcase built purely with semantic HTML and modern CSS.
-          </p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="contact.html">Reserve a Table</a>
-            <a class="btn btn-ghost" href="about.html">Our Story</a>
+  <main id="top">
+    <section class="hero container">
+      <div class="hero-main">
+        <p class="kicker">BSc (Hons) Software Engineering &bull; Matara, Sri Lanka</p>
+        <h1>Building reliable web, mobile, and systems software.</h1>
+        <p class="lead">
+          I&rsquo;m <strong>Kirambage Malindu Vikash Indumina</strong>. I focus on clean architecture,
+          accessible interfaces, and practical engineering across full-stack, Java/Android, data, and database systems.
+        </p>
+        <div class="actions">
+          <a class="btn solid" href="#work">Selected Work</a>
+          <a class="btn outline" href="https://github.com/induminamalindu-hue" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+      </div>
+
+      <aside class="hero-aside" aria-label="Profile Summary">
+        <figure class="portrait-frame">
+          <img
+            src="assets/profile.jpg"
+            alt="Portrait of Kirambage Malindu Vikash Indumina"
+            onerror="this.closest('.portrait-frame').classList.add('is-fallback')"
+          >
+          <div class="portrait-fallback" aria-hidden="true">MI</div>
+        </figure>
+
+        <div class="hero-meta">
+          <div class="stat">
+            <span class="stat-num">11</span>
+            <span class="stat-label">Academic &amp; shipped builds</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">Full-Stack</span>
+            <span class="stat-label">Web, Android, .NET, SQL</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">2027</span>
+            <span class="stat-label">Codveda Task 2 Submission</span>
           </div>
         </div>
-        <div class="hero-media">
-          <img
-            src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1000&q=80"
-            alt="Pour-over coffee and warm pastries on a wooden counter"
-          >
+      </aside>
+    </section>
+
+    <section id="work" class="section container">
+      <div class="section-header">
+        <div>
+          <p class="kicker">Archive</p>
+          <h2>Selected Projects</h2>
+        </div>
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button class="filter-btn is-active" data-filter="all" type="button">All</button>
+          <button class="filter-btn" data-filter="web" type="button">Web</button>
+          <button class="filter-btn" data-filter="mobile" type="button">Mobile &amp; Desktop</button>
+          <button class="filter-btn" data-filter="systems" type="button">Systems &amp; Data</button>
+        </div>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card reveal" data-category="web">
+          <div class="project-top">
+            <span class="mono">01 / WEB</span>
+            <span class="stack">PHP &bull; MySQL</span>
+          </div>
+          <h3>GlobeTrek Adventures</h3>
+          <p>Dynamic travel and tourism management platform with structured booking flows and catalog views.</p>
+        </article>
+
+        <article class="project-card reveal" data-category="mobile">
+          <div class="project-top">
+            <span class="mono">02 / DESKTOP</span>
+            <span class="stack">Java Swing</span>
+          </div>
+          <h3>The Little Book Haven</h3>
+          <p>Object-oriented bookstore management application with inventory handling and GUI workflows.</p>
+        </article>
+
+        <article class="project-card reveal" data-category="mobile">
+          <div class="project-top">
+            <span class="mono">03 / ANDROID</span>
+            <span class="stack">Java &bull; XML &bull; Firebase</span>
+          </div>
+          <h3>printXpress</h3>
+          <p>Mobile digital-printing order workflow backed by cloud storage and real-time status updates.</p>
+        </article>
+
+        <article class="project-card reveal" data-category="systems">
+          <div class="project-top">
+            <span class="mono">04 / ARCHITECTURE</span>
+            <span class="stack">Diagrams &bull; Modeling</span>
+          </div>
+          <h3>Logic Layouts &amp; Diagrams</h3>
+          <p>System flowcharts, ER/UML blueprints, and data-routing specs for multi-tier applications.</p>
+        </article>
+
+        <article class="project-card reveal" data-category="web">
+          <div class="project-top">
+            <span class="mono">05 / FULL-STACK</span>
+            <span class="stack">React &bull; Node &bull; MySQL</span>
+          </div>
+          <h3>EduMind</h3>
+          <p>Smart college management suite pairing a web portal with an Android companion client.</p>
+        </article>
+
+        <article class="project-card reveal" data-category="web">
+          <div class="project-top">
+            <span class="mono">06 / AI WEB</span>
+            <span class="stack">Web Platform</span>
+          </div>
+          <h3>BizShield-AI</h3>
+          <p>Business intelligence web platform with Growth Mode and Crisis Mode scenarios, showcased at ICBT Exito.</p>
+        </article>
+
+        <article class="project-card reveal" data-category="web">
+          <div class="project-top">
+            <span class="mono">07 / WEB APP</span>
+            <span class="stack">Netlify &bull; Firebase</span>
+          </div>
+          <h3>UniSchedule</h3>
+          <p>Bilingual university timetable and course organizer hosted with authentication support.</p>
+        </article>
+
+        <article class="project-card reveal" data-category="mobile">
+          <div class="project-top">
+            <span class="mono">08 / FINANCE</span>
+            <span class="stack">Multi-Language</span>
+          </div>
+          <h3>Smart Expense Tracker</h3>
+          <p>Expense management application supporting Sinhala, English, and Tamil workflows.</p>
+        </article>
+
+        <article class="project-card reveal" data-category="web">
+          <div class="project-top">
+            <span class="mono">09 / SOA</span>
+            <span class="stack">.NET Core API &bull; React</span>
+          </div>
+          <h3>KMC Event Portal</h3>
+          <p>Service-oriented event management portal combining a .NET Core Web API with a React frontend.</p>
+        </article>
+
+        <article class="project-card reveal" data-category="systems">
+          <div class="project-top">
+            <span class="mono">10 / DATABASE</span>
+            <span class="stack">T-SQL &bull; SQL Server</span>
+          </div>
+          <h3>GreenTrack</h3>
+          <p>3NF relational environmental monitoring database schema designed for structured telemetry.</p>
+        </article>
+
+        <article class="project-card reveal" data-category="systems">
+          <div class="project-top">
+            <span class="mono">11 / ANALYTICS</span>
+            <span class="stack">R &bull; RStudio</span>
+          </div>
+          <h3>Building Cooling Loads Analysis</h3>
+          <p>Statistical analysis of energy efficiency data exploring thermal load patterns.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="capabilities" class="section container">
+      <div class="section-header">
+        <div>
+          <p class="kicker">Toolkit</p>
+          <h2>Core Capabilities</h2>
+        </div>
+      </div>
+
+      <div class="cap-grid">
+        <div class="cap-col reveal">
+          <h3>Frontend &amp; UI</h3>
+          <ul>
+            <li>Semantic HTML5, CSS Grid/Flexbox, responsive media queries</li>
+            <li>React, TypeScript, accessible component states</li>
+          </ul>
+        </div>
+        <div class="cap-col reveal">
+          <h3>Backend &amp; Data</h3>
+          <ul>
+            <li>Node.js/Express, PHP, .NET Core Web APIs</li>
+            <li>MySQL, SQL Server (T-SQL), Firebase Firestore</li>
+          </ul>
+        </div>
+        <div class="cap-col reveal">
+          <h3>Engineering Habits</h3>
+          <ul>
+            <li>Relational modeling, API testing, clean Git commits</li>
+            <li>Green software &amp; performance-conscious assets</li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <section class="section">
-      <div class="container">
-        <div class="section-head">
-          <h2>Signature Offerings</h2>
-          <p>Focused menus and calm spaces crafted for unhurried mornings.</p>
-        </div>
-        <div class="cards-grid">
-          <article class="card">
-            <span class="card-tag">01</span>
-            <h3>Knuckles Pour-Over</h3>
-            <p>Floral cacao notes with a clean citrus finish, brewed to order at 93&deg;C.</p>
-          </article>
-          <article class="card">
-            <span class="card-tag">02</span>
-            <h3>Cardamom Brioche</h3>
-            <p>Naturally leavened dough brushed with Ceylon spice butter and toasted sugar.</p>
-          </article>
-          <article class="card">
-            <span class="card-tag">03</span>
-            <h3>Cold Brew Reserve</h3>
-            <p>Steeped for 18 hours for low acidity and a smooth, lingering finish.</p>
-          </article>
-        </div>
+    <section id="contact" class="section container contact-band reveal">
+      <div>
+        <p class="kicker">Contact</p>
+        <h2>Open to internships &amp; collaborative builds.</h2>
+        <p class="lead compact">Deniyaya, Matara &bull; Available remotely or hybrid.</p>
+      </div>
+      <div class="contact-actions">
+        <button id="copy-email" class="btn solid" type="button" data-email="induminamalindu@gmail.com">
+          Copy Email Address
+        </button>
+        <span id="copy-status" class="copy-status" role="status" aria-live="polite"></span>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-grid">
-      <div>
-        <a class="brand" href="index.html">
-          <span class="brand-mark" aria-hidden="true">CR</span>
-          <span>Ceylon Roast</span>
-        </a>
-        <p class="footer-copy">
-          Crafted for Codveda Technologies Web Development Internship &mdash; Task 1.
-        </p>
-      </div>
-      <div>
-        <h4>Pages</h4>
-        <ul class="footer-links">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Visit</h4>
-        <p class="footer-copy">Beach Road, Matara<br>Daily, 6:30 AM &ndash; 7:00 PM</p>
-      </div>
-    </div>
+  <footer class="footer container">
+    <span>Kirambage Malindu Vikash Indumina</span>
   </footer>
+
+  <script src="main.js" defer></script>
 </body>
 </html>
